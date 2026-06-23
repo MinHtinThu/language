@@ -1,0 +1,48 @@
+{
+    "Votes": [
+        {
+            "questionID": "2",
+            "username": "STUDENT1"
+        },
+        {
+            "questionID": "9",
+            "username": "STUDENT1"
+        },
+        {
+            "questionID": "7",
+            "username": "STUDENT1"
+        },
+        {
+            "questionID": "10",
+            "username": "STUDENT1"
+        },
+        {
+            "questionID": "8",
+            "username": "STUDENT1"
+        },
+        {
+            "questionID": "1",
+            "username": "STUDENT1"
+        },
+        {
+            "questionID": "3",
+            "username": "STUDENT1"
+        },
+        {
+            "questionID": "11",
+            "username": "STUDENT2"
+        },
+        {
+            "questionID": "12",
+            "username": "STUDENT1"
+        },
+        {
+            "questionID": "11",
+            "username": "STUDENT1"
+        },
+        {
+            "questionID": "16",
+            "username": "STUDENT1"
+        }
+    ]
+}

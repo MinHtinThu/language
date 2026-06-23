@@ -1,0 +1,46 @@
+{
+    "modules": [
+        {
+            "code": "5230COMP",
+            "name": "Mobile and Web Developer",
+            "tutor": "CSMSTAFF1"
+        },
+        {
+            "code": "4300COMP",
+            "name": "Programming in Java",
+            "tutor": "CSMSTAFF1"
+        },
+        {
+            "code": "4500COMP",
+            "name": "Computer Systems Architecture",
+            "tutor": "CSMSTAFF3"
+        },
+        {
+            "code": "6555COMP",
+            "name": "Advanced AI",
+            "tutor": "CSMSTAFF2"
+        },
+        {
+            "code": "CS102",
+            "name": "MERN Full Stack"
+        },
+        {
+            "code": "55555COMP",
+            "name": "MERN"
+        },
+        {
+            "code": "6666COMP",
+            "name": "React"
+        },
+        {
+            "code": "555COMP",
+            "name": "Introduction To Programming",
+            "tutor": "CSMSTAFF1"
+        },
+        {
+            "code": "3242COMP",
+            "name": "New To Programming",
+            "tutor": "CSMSTAFF1"
+        }
+    ]
+}
